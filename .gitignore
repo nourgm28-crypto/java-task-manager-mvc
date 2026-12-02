@@ -1,0 +1,20 @@
+# Java compiled output
+*.class
+out/
+build/
+target/
+
+# Generated reports
+*.pdf
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
